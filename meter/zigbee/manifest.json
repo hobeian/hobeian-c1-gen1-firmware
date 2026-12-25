@@ -1,0 +1,20 @@
+{
+  "name": "Hobeian C1M Gen1 Zigbee",
+  "model": "Hobeian C1M Gen1",
+  "channel": "zigbee",
+  "project": "c1m_zigbee",
+  "version": "2026-12-26 00:52",
+  "builds": [
+    {
+      "chipFamily": "ESP32-C6",
+      "ota": {
+        "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-c1-gen1-firmware@main/meter/zigbee/firmware.bin",
+        "size": 560384,
+        "sha256": "8cf7a8cc1aa3b240155e3b1e1296b4c1680a9ea1205d8cb8c41fd490b1b0e654",
+        "crc32": "21ce7ab4",
+        "md5": "35cad399c1d61ed593459ec921b36217",
+        "summary": "Hobeian C1M Gen1 Zigbee | ESP32-C6 | 2026-12-26 00:52 | 560384 bytes"
+      }
+    }
+  ]
+}
