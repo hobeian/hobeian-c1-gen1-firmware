@@ -3,17 +3,17 @@
   "model": "Hobeian C1M Gen1",
   "channel": "web",
   "project": "c1m_web",
-  "version": "2026-12-27 22:29",
+  "version": "2026-12-27 23:31",
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-c1-gen1-firmware@main/meter/web/firmware.bin",
-        "size": 1544368,
-        "sha256": "25750ff700714badeb9891da7422734c406fb8902e3cd0ff2d50e416aecb4406",
-        "crc32": "71366f7f",
-        "md5": "cb20983ee0ad4633329793d96dbcbcdf",
-        "summary": "Hobeian C1M Gen1 Web UI | ESP32-C6 | 2026-12-27 22:29 | 1544368 bytes"
+        "size": 1547504,
+        "sha256": "b99b55462e3d1f983782152e190b0ea7aad0bbfafa28f3db3fbed239d96d9e40",
+        "crc32": "148fc82d",
+        "md5": "90298edf3f14ac6c98b849058b639cd3",
+        "summary": "Hobeian C1M Gen1 Web UI | ESP32-C6 | 2026-12-27 23:31 | 1547504 bytes"
       }
     }
   ]
