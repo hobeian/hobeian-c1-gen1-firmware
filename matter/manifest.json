@@ -3,17 +3,17 @@
   "model": "Hobeian C1 Gen1",
   "channel": "matter",
   "project": "r1_matter",
-  "version": "2026-12-28 20:11",
+  "version": "2026-12-29 11:10",
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-c1-gen1-firmware@main/matter/firmware.bin",
-        "size": 1704064,
-        "sha256": "792f1e3f27b7205803b0020b0849ce1c02b6d44e2bf3ca6f068e9c7fc2a55153",
-        "crc32": "deae9318",
-        "md5": "f311936062595f5808dd724916c872f9",
-        "summary": "Hobeian C1 Gen1 Matter | ESP32-C6 | 2026-12-28 20:11 | 1704064 bytes"
+        "size": 1704160,
+        "sha256": "8bda052345ae7db680e8eaff9aad068be89eeefe0d9523a9e0d2e2f4a2cf08b2",
+        "crc32": "c4933510",
+        "md5": "4b0fa4cfc9959356ab0afee0c2f77b93",
+        "summary": "Hobeian C1 Gen1 Matter | ESP32-C6 | 2026-12-29 11:10 | 1704160 bytes"
       }
     }
   ]

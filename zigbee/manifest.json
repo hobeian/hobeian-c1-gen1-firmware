@@ -3,17 +3,17 @@
   "model": "Hobeian C1 Gen1",
   "channel": "zigbee",
   "project": "c1_zigbee",
-  "version": "2026-12-28 20:11",
+  "version": "2026-12-29 11:09",
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-c1-gen1-firmware@main/zigbee/firmware.bin",
-        "size": 512944,
-        "sha256": "714b9d5bd498a911c0ebbd657c256e0cea4bc6f0f19137a27a0753c3c85bf610",
-        "crc32": "4eda94f1",
-        "md5": "48844618f9346b63b9c0cf25e2d59585",
-        "summary": "Hobeian C1 Gen1 Zigbee | ESP32-C6 | 2026-12-28 20:11 | 512944 bytes"
+        "size": 513024,
+        "sha256": "5a67b4fa421ef019eb3d43af058d134377cbfb37e3a6503ef2f3dd8913b87c58",
+        "crc32": "3e553d96",
+        "md5": "d9c604ed82cd32ac8f26ec0e7f236739",
+        "summary": "Hobeian C1 Gen1 Zigbee | ESP32-C6 | 2026-12-29 11:09 | 513024 bytes"
       }
     }
   ]
