@@ -1,6 +1,6 @@
 {
   "name": "Hobeian C1M Gen1 Web UI",
-  "version": "2027-01-01 10:52",
+  "version": "2027-01-01 23:42",
   "model": "Hobeian C1M Gen1",
   "channel": "web",
   "project": "c1m_web",
@@ -9,11 +9,11 @@
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-c1-gen1-firmware@main/meter/web/firmware.bin",
-        "size": 1783200,
-        "sha256": "631649c6e6f45af3808ca191d14eca6b9eb374cd79562c144d659b5572fe0c43",
-        "crc32": "3391aac7",
-        "md5": "94472550b1284b43658d2acac422e2f0",
-        "summary": "Hobeian C1M Gen1 Web UI | 2027-01-01 10:52 | 1783200 bytes",
+        "size": 1807984,
+        "sha256": "ff329ba3ddbc348776c1c484af0e947456f474da84636428c116504e70ee6072",
+        "crc32": "0bef4df6",
+        "md5": "d37b28a812a31d28f6e71f1446385475",
+        "summary": "Hobeian C1M Gen1 Web UI | 2027-01-01 23:42 | 1807984 bytes",
         "encoding": "xor32-v1"
       }
     }

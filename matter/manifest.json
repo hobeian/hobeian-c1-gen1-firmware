@@ -1,9 +1,9 @@
 {
   "name": "Hobeian C1 Gen1 Matter",
+  "version": "2026-12-29 11:10",
   "model": "Hobeian C1 Gen1",
   "channel": "matter",
   "project": "r1_matter",
-  "version": "2026-12-29 11:10",
   "builds": [
     {
       "chipFamily": "ESP32-C6",
@@ -13,7 +13,8 @@
         "sha256": "8bda052345ae7db680e8eaff9aad068be89eeefe0d9523a9e0d2e2f4a2cf08b2",
         "crc32": "c4933510",
         "md5": "4b0fa4cfc9959356ab0afee0c2f77b93",
-        "summary": "Hobeian C1 Gen1 Matter | ESP32-C6 | 2026-12-29 11:10 | 1704160 bytes"
+        "summary": "Hobeian C1 Gen1 Matter | 2026-12-29 11:10 | 1704160 bytes",
+        "encoding": "xor32-v1"
       }
     }
   ]

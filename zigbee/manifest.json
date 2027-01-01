@@ -1,9 +1,9 @@
 {
   "name": "Hobeian C1 Gen1 Zigbee",
+  "version": "2026-12-29 11:09",
   "model": "Hobeian C1 Gen1",
   "channel": "zigbee",
   "project": "c1_zigbee",
-  "version": "2026-12-29 11:09",
   "builds": [
     {
       "chipFamily": "ESP32-C6",
@@ -13,7 +13,8 @@
         "sha256": "5a67b4fa421ef019eb3d43af058d134377cbfb37e3a6503ef2f3dd8913b87c58",
         "crc32": "3e553d96",
         "md5": "d9c604ed82cd32ac8f26ec0e7f236739",
-        "summary": "Hobeian C1 Gen1 Zigbee | ESP32-C6 | 2026-12-29 11:09 | 513024 bytes"
+        "summary": "Hobeian C1 Gen1 Zigbee | 2026-12-29 11:09 | 513024 bytes",
+        "encoding": "xor32-v1"
       }
     }
   ]
